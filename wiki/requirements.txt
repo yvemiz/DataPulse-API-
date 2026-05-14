@@ -1,0 +1,12 @@
+# Wiki Agent Python 依赖
+# 用户已在 conda langchain_1_env 中安装好大部分依赖
+# 如在新环境部署，执行: pip install -r requirements.txt
+
+langchain>=1.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.1.0
+langchain-core>=0.1.0
+openai>=1.0.0
+pymysql>=1.1.0
+python-dotenv>=1.0.0
+requests>=2.31.0

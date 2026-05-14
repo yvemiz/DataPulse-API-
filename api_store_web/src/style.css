@@ -1,0 +1,137 @@
+:root {
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+    color-scheme: light dark;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #242424;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+    font-weight: 500;
+    color: #646cff;
+    text-decoration: inherit;
+}
+
+a:hover {
+    color: #535bf2;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 3.2em;
+    line-height: 1.1;
+}
+
+button {
+    border-radius: 8px;
+    border: 1px solid transparent;
+    padding: 0.6em 1.2em;
+    font-size: 1em;
+    font-weight: 500;
+    font-family: inherit;
+    background-color: #1a1a1a;
+    cursor: pointer;
+    transition: border-color 0.25s;
+}
+
+button:hover {
+    border-color: #646cff;
+}
+
+button:focus,
+button:focus-visible {
+    outline: 4px auto -webkit-focus-ring-color;
+}
+
+.card {
+    padding: 2em;
+}
+
+#app {
+    width: 100%;
+    margin: 0 auto;
+    height: 100%;
+    position: relative;
+    z-index: 1;
+}
+
+@media (prefers-color-scheme: light) {
+     :root {
+        color: #213547;
+        background-color: #ffffff;
+    }
+    a:hover {
+        color: #747bff;
+    }
+    button {
+        background-color: #f9f9f9;
+    }
+}
+
+
+/* 动态星空背景 */
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+/* 暗色基底与柔光 */
+
+body::before {
+    background: radial-gradient(1000px 600px at 10% 120%, rgba(32, 60, 103, 0.35) 0%, rgba(11, 18, 32, 0.0) 60%) no-repeat, radial-gradient(800px 500px at 90% -20%, rgba(22, 38, 72, 0.35) 0%, rgba(11, 18, 32, 0.0) 60%) no-repeat, #0b1220;
+}
+
+
+/* 星点层与漂移闪烁 */
+
+body::after {
+    background-image: radial-gradient(2px 2px at 5% 12%, rgba(255, 255, 255, 0.9) 50%, transparent 52%), radial-gradient(2px 2px at 18% 42%, rgba(255, 255, 255, 0.9) 50%, transparent 52%), radial-gradient(1.6px 1.6px at 27% 8%, rgba(255, 255, 255, 0.8) 50%, transparent 52%), radial-gradient(1.8px 1.8px at 33% 70%, rgba(255, 255, 255, 0.85) 50%, transparent 52%), radial-gradient(2.2px 2.2px at 44% 25%, rgba(255, 255, 255, 0.9) 50%, transparent 52%), radial-gradient(1.6px 1.6px at 52% 55%, rgba(255, 255, 255, 0.8) 50%, transparent 52%), radial-gradient(2px 2px at 61% 14%, rgba(255, 255, 255, 0.9) 50%, transparent 52%), radial-gradient(1.8px 1.8px at 69% 80%, rgba(255, 255, 255, 0.85) 50%, transparent 52%), radial-gradient(2.2px 2.2px at 78% 34%, rgba(255, 255, 255, 0.9) 50%, transparent 52%), radial-gradient(1.6px 1.6px at 87% 60%, rgba(255, 255, 255, 0.8) 50%, transparent 52%), radial-gradient(2px 2px at 95% 18%, rgba(255, 255, 255, 0.9) 50%, transparent 52%), radial-gradient(1.8px 1.8px at 12% 78%, rgba(255, 255, 255, 0.85) 50%, transparent 52%), radial-gradient(2.2px 2.2px at 24% 38%, rgba(255, 255, 255, 0.9) 50%, transparent 52%), radial-gradient(1.6px 1.6px at 36% 12%, rgba(255, 255, 255, 0.8) 50%, transparent 52%), radial-gradient(2px 2px at 48% 72%, rgba(255, 255, 255, 0.9) 50%, transparent 52%), radial-gradient(1.8px 1.8px at 58% 30%, rgba(255, 255, 255, 0.85) 50%, transparent 52%), radial-gradient(2.2px 2.2px at 70% 6%, rgba(255, 255, 255, 0.9) 50%, transparent 52%), radial-gradient(1.6px 1.6px at 82% 52%, rgba(255, 255, 255, 0.8) 50%, transparent 52%), radial-gradient(2px 2px at 92% 26%, rgba(255, 255, 255, 0.9) 50%, transparent 52%), radial-gradient(1.8px 1.8px at 8% 52%, rgba(255, 255, 255, 0.85) 50%, transparent 52%);
+    background-repeat: no-repeat;
+    animation: starDrift 30s linear infinite, twinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes starDrift {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-50%);
+    }
+}
+
+@keyframes twinkle {
+    0%,
+    100% {
+        opacity: 0.75;
+    }
+    50% {
+        opacity: 1;
+    }
+}

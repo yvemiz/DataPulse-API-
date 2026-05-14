@@ -1,0 +1,283 @@
+page {
+	background-color: #f1f1f1;
+	font-size: 27rpx;
+	font-family: Helvetica Neue, Helvetica, sans-serif;
+	box-sizing: border-box;
+}
+
+////////////////////////////////////////////布局-开始////////////////////////////////////
+// 水平垂直居中
+.snowy-flex-vh-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%
+}
+
+// 垂直居中
+.snowy-flex-v-center {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+// 水平居中
+.snowy-flex-h-center {
+    display: flex;
+    justify-content: center;
+    width: 100%
+}
+// 水平居右
+.snowy-flex-end {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%
+}
+////////////////////////////////////////////布局-结束////////////////////////////////////
+
+////////////////////////////////////////////文字-开始////////////////////////////////////
+// 省略
+.snowy-text-ellipsis {
+	text-overflow: ellipsis;
+	overflow: hidden;
+	white-space: nowrap;
+}
+
+// 加粗
+.snowy-text-bold {
+	font-weight: bold;
+}
+
+// 文字居中
+.snowy-text-center {
+    text-align: center;
+    width: 100%
+}
+
+// 文字居右
+.snowy-text-right {
+    text-align: right;
+    width: 100%
+}
+////////////////////////////////////////////文字-结束////////////////////////////////////
+
+///////////////////////////////////////////颜色-开始////////////////////////////////////
+
+.snowy-color-primary {
+	color: $snowy-primary;
+}
+
+.snowy-color-white {
+	color: #ffffff;
+}
+
+.snowy-color-grey {
+	color: #999;
+}
+
+.snowy-color-transparent {
+	background-color: transparent;
+}
+///////////////////////////////////////////颜色-结束////////////////////////////////////
+
+
+////////////////////////////////////////////标题-开始////////////////////////////////////
+.snowy-main-title {
+	font-size: 28rpx;
+}
+
+.snowy-sub-title {
+	@extend .snowy-color-grey;
+	font-size: 26rpx;
+}
+////////////////////////////////////////////标题-结束////////////////////////////////////
+
+// 阴影
+.snowy-shadow {
+	background-color: #ffffff;
+	box-shadow: 0 1rpx 1rpx #ccc;
+	@if $snowy-style == 'circular' {
+		border-radius: 10rpx;
+	}
+}
+
+// 九宫格居中
+.snowy-grid-center {
+	@extend .snowy-flex-vh-center;
+    flex: 1; 
+	flex-direction: column;
+}
+
+
+$snowy-left-right: 5rpx;
+
+$snowy-item-margin-bottom: 5rpx;
+
+
+// snwoy-page + snwoy-item + snowy-padding
+.snowy-page {
+	@if $snowy-style == 'circular' {
+		padding: $snowy-left-right;
+	}
+}
+
+.snowy-item {
+	margin: 0rpx 0rpx $snowy-item-margin-bottom 0rpx;
+	padding: 2rpx;
+}
+
+// snowy-z-paging-top + snowy-z-paging-item + snowy-padding
+.snowy-z-paging-top {
+	margin: 0 0 $snowy-item-margin-bottom 0;
+}
+
+.snowy-z-paging-item {
+	@extend .snowy-item;
+	@if $snowy-style == 'circular' {
+		margin: 0 $snowy-left-right $snowy-item-margin-bottom $snowy-left-right;
+	} 
+	@if $snowy-style == 'square' {
+		margin: 0 0 $snowy-item-margin-bottom 0;
+	}
+}
+
+.snowy-padding {
+	padding: 20rpx;
+}
+
+.snowy-hover:hover {
+	box-shadow: 1rpx 2rpx 2rpx $snowy-primary;
+}
+
+.snowy-form {
+	@extend .snowy-shadow;
+	padding: 30rpx;
+}
+
+////////////////////////////////////////////夜间模式////////////////////////////////////
+.dark-mode.dark-mode {
+	background:
+		radial-gradient(circle at 90% 0%, rgba(59, 130, 246, 0.16), transparent 32%),
+		linear-gradient(180deg, #07111f 0%, #0f172a 48%, #111827 100%) !important;
+	color: #e5e7eb;
+}
+
+.dark-mode.dark-mode .account-card,
+.dark-mode.dark-mode .stat-card,
+.dark-mode.dark-mode .publish-card,
+.dark-mode.dark-mode .nav-card,
+.dark-mode.dark-mode .recent-card,
+.dark-mode.dark-mode .settings-card,
+.dark-mode.dark-mode .form-card,
+.dark-mode.dark-mode .hero-card,
+.dark-mode.dark-mode .api-card,
+.dark-mode.dark-mode .post-card,
+.dark-mode.dark-mode .content-card,
+.dark-mode.dark-mode .comment-section,
+.dark-mode.dark-mode .feature-card,
+.dark-mode.dark-mode .doc-card,
+.dark-mode.dark-mode .detail-card,
+.dark-mode.dark-mode .comment-item,
+.dark-mode.dark-mode .state-card,
+.dark-mode.dark-mode .chat-item,
+.dark-mode.dark-mode .chat-header,
+.dark-mode.dark-mode .info-card,
+.dark-mode.dark-mode .receive-card,
+.dark-mode.dark-mode .top-card,
+.dark-mode.dark-mode .category-tabs,
+.dark-mode.dark-mode .search-panel,
+.dark-mode.dark-mode .search-card {
+	background: rgba(15, 23, 42, 0.94) !important;
+	border-color: rgba(71, 85, 105, 0.86) !important;
+	box-shadow: 0 18rpx 44rpx rgba(0, 0, 0, 0.26) !important;
+	color: #e5e7eb !important;
+}
+
+.dark-mode.dark-mode .hero-card,
+.dark-mode.dark-mode .top-card {
+	background:
+		radial-gradient(circle at top right, rgba(37, 99, 235, 0.22), transparent 38%),
+		linear-gradient(135deg, #1e3a8a, #020617) !important;
+}
+
+.dark-mode.dark-mode .title,
+.dark-mode.dark-mode .api-title,
+.dark-mode.dark-mode .post-title,
+.dark-mode.dark-mode .section-title,
+.dark-mode.dark-mode .nav-title,
+.dark-mode.dark-mode .activity-title,
+.dark-mode.dark-mode .chat-title,
+.dark-mode.dark-mode .panel-title,
+.dark-mode.dark-mode .user-title,
+.dark-mode.dark-mode .nickname,
+.dark-mode.dark-mode .name,
+.dark-mode.dark-mode .detail-title,
+.dark-mode.dark-mode .doc-title,
+.dark-mode.dark-mode .comment-title,
+.dark-mode.dark-mode .field-label,
+.dark-mode.dark-mode .dynamic-title,
+.dark-mode.dark-mode .stat-value {
+	color: #f8fafc !important;
+}
+
+.dark-mode.dark-mode .desc,
+.dark-mode.dark-mode .api-desc,
+.dark-mode.dark-mode .post-desc,
+.dark-mode.dark-mode .nav-desc,
+.dark-mode.dark-mode .activity-desc,
+.dark-mode.dark-mode .section-sub,
+.dark-mode.dark-mode .chat-subtitle,
+.dark-mode.dark-mode .panel-subtitle,
+.dark-mode.dark-mode .signature,
+.dark-mode.dark-mode .hero-desc,
+.dark-mode.dark-mode .feature-value,
+.dark-mode.dark-mode .doc-value,
+.dark-mode.dark-mode .comment-subtitle,
+.dark-mode.dark-mode .field-placeholder,
+.dark-mode.dark-mode .stat-label,
+.dark-mode.dark-mode .price-preview-desc,
+.dark-mode.dark-mode .empty-tip {
+	color: #94a3b8 !important;
+}
+
+.dark-mode.dark-mode .text-field,
+.dark-mode.dark-mode .textarea-field,
+.dark-mode.dark-mode .picker-field,
+.dark-mode.dark-mode .composer-input,
+.dark-mode.dark-mode .price-input-wrap,
+.dark-mode.dark-mode .dynamic-card,
+.dark-mode.dark-mode .category-pill,
+.dark-mode.dark-mode .scene-card,
+.dark-mode.dark-mode .comment-input-area,
+.dark-mode.dark-mode .post-content,
+.dark-mode.dark-mode .copy-row,
+.dark-mode.dark-mode .sub-comments,
+.dark-mode.dark-mode .message-scroll,
+.dark-mode.dark-mode .stat-item {
+	background: rgba(30, 41, 59, 0.96) !important;
+	border-color: rgba(71, 85, 105, 0.88) !important;
+	color: #e5e7eb !important;
+}
+
+.dark-mode.dark-mode input,
+.dark-mode.dark-mode textarea {
+	color: #e5e7eb !important;
+}
+
+.dark-mode.dark-mode .bubble {
+	background: #1e293b !important;
+	color: #e5e7eb !important;
+}
+
+.dark-mode.dark-mode .me .bubble {
+	background: #1d4ed8 !important;
+	color: #eff6ff !important;
+}
+
+.dark-mode.dark-mode .action-row,
+.dark-mode.dark-mode .composer,
+.dark-mode.dark-mode .tabbar-bg,
+.dark-mode.dark-mode .tabbar-inner {
+	background: rgba(15, 23, 42, 0.96) !important;
+	border-color: rgba(71, 85, 105, 0.86) !important;
+}

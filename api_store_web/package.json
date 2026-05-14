@@ -1,0 +1,29 @@
+{
+    "name": "api_store_web",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "lint": "eslint --ext .js,.vue src/",
+        "lint:fix": "eslint --fix --ext .js,.vue src/"
+    },
+    "dependencies": {
+        "@element-plus/icons-vue": "^2.3.2",
+        "axios": "^1.13.2",
+        "element-plus": "^2.11.9",
+        "marked": "^15.0.8",
+        "pinia": "^3.0.4",
+        "sm-crypto": "^0.3.13",
+        "vue": "^3.5.24",
+        "vue-router": "^4.6.3"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^6.0.1",
+        "eslint": "^9.39.1",
+        "eslint-plugin-vue": "^10.6.2",
+        "vite": "^7.2.4"
+    }
+}

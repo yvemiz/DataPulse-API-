@@ -1,0 +1,71 @@
+{
+  "groups": [
+    {
+      "name": "wiki.agent",
+      "type": "vip.xiaonuo.client.modular.wikiagent.config.WikiAgentProperties",
+      "sourceType": "vip.xiaonuo.client.modular.wikiagent.config.WikiAgentProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "wiki.agent.conda-env",
+      "type": "java.lang.String",
+      "description": "Conda环境名（不为空时优先使用 conda run -n <env> python）",
+      "sourceType": "vip.xiaonuo.client.modular.wikiagent.config.WikiAgentProperties",
+      "defaultValue": "langchain_1_env"
+    },
+    {
+      "name": "wiki.agent.deepseek-api-key",
+      "type": "java.lang.String",
+      "description": "DeepSeek API key",
+      "sourceType": "vip.xiaonuo.client.modular.wikiagent.config.WikiAgentProperties",
+      "defaultValue": ""
+    },
+    {
+      "name": "wiki.agent.deepseek-base-url",
+      "type": "java.lang.String",
+      "description": "DeepSeek API base URL",
+      "sourceType": "vip.xiaonuo.client.modular.wikiagent.config.WikiAgentProperties",
+      "defaultValue": "https:\/\/api.deepseek.com\/v1"
+    },
+    {
+      "name": "wiki.agent.deepseek-model",
+      "type": "java.lang.String",
+      "description": "DeepSeek 模型名称",
+      "sourceType": "vip.xiaonuo.client.modular.wikiagent.config.WikiAgentProperties",
+      "defaultValue": "deepseek-chat"
+    },
+    {
+      "name": "wiki.agent.enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否启用Agent功能",
+      "sourceType": "vip.xiaonuo.client.modular.wikiagent.config.WikiAgentProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "wiki.agent.process-timeout",
+      "type": "java.lang.Integer",
+      "description": "ProcessBuilder超时时间（毫秒）",
+      "sourceType": "vip.xiaonuo.client.modular.wikiagent.config.WikiAgentProperties",
+      "defaultValue": 60000
+    },
+    {
+      "name": "wiki.agent.python-path",
+      "type": "java.lang.String",
+      "description": "Python可执行文件路径",
+      "sourceType": "vip.xiaonuo.client.modular.wikiagent.config.WikiAgentProperties",
+      "defaultValue": "python"
+    },
+    {
+      "name": "wiki.agent.wiki-path",
+      "type": "java.lang.String",
+      "description": "Wiki目录路径（相对或绝对路径）",
+      "sourceType": "vip.xiaonuo.client.modular.wikiagent.config.WikiAgentProperties",
+      "defaultValue": "..\/wiki"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}

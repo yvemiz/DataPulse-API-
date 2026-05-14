@@ -1,0 +1,13 @@
+vip\xiaonuo\auth\api\AuthApi.class
+vip\xiaonuo\auth\core\annotation\SaClientCheckPermission.class
+vip\xiaonuo\auth\core\util\StpClientUtil.class
+vip\xiaonuo\auth\core\util\StpLoginUserUtil.class
+vip\xiaonuo\auth\core\pojo\SaBaseLoginUser.class
+vip\xiaonuo\auth\core\annotation\SaClientCheckLogin.class
+vip\xiaonuo\auth\api\SaBaseLoginUserApi.class
+vip\xiaonuo\auth\core\pojo\SaBaseLoginUser$DataScope.class
+vip\xiaonuo\auth\core\util\StpClientLoginUserUtil.class
+vip\xiaonuo\auth\core\annotation\SaClientCheckRole.class
+vip\xiaonuo\auth\core\pojo\SaBaseClientLoginUser$DataScope.class
+vip\xiaonuo\auth\core\pojo\SaBaseClientLoginUser.class
+vip\xiaonuo\auth\core\enums\SaClientTypeEnum.class

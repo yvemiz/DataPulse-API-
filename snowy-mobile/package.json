@@ -1,0 +1,16 @@
+{
+	"name": "snowy-mobile",
+	"version": "1.0.0",
+	"license": "Apache-2.0",
+	"description": "小诺团队旗下Snowy移动端前端",
+	"main": "main.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"keywords": [],
+	"author": "xiaonuo-Team",
+	"dependencies": {
+		"default-passive-events": "^2.0.0",
+		"sm-crypto": "^0.3.11"
+	}
+}
